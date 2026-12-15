@@ -86,7 +86,7 @@ forums.lanik.us/
 
 ## Current Environment and Versions
 
-- **phpBB Core Version**: `3.3.19`
+- **phpBB Core Version**: `3.3.20`
 - **PHP Support Range**: `^7.2 || ^8.0.0` (`composer.json`), with
   `config.platform.php` pinned to `7.2` for dependency resolution
 - **Runtime Container**: `php:8.0-fpm-alpine` (`Dockerfile`)
