@@ -119,20 +119,13 @@
 		// <![CDATA[
 			function update_image(newimage)
 			{
-				var imageElem = document.getElementById('image_upload_icon');
-				var safeFilenamePattern = /^[A-Za-z0-9._-]+\.(?:gif|png|jpe?g|webp|svg)$/i;
-
 				if (newimage == 'no_image')
 				{
-					imageElem.src = "{ROOT_PATH}images/spacer.gif";
-				}
-				else if (safeFilenamePattern.test(newimage))
-				{
-					imageElem.src = "{ROOT_PATH}{IMG_PATH}/" + newimage;
+					document.getElementById('image_upload_icon').src = "{ROOT_PATH}images/spacer.gif";
 				}
 				else
 				{
-					imageElem.src = "{ROOT_PATH}images/spacer.gif";
+					document.getElementById('image_upload_icon').src = "{ROOT_PATH}{IMG_PATH}/" + newimage;
 				}
 			}
 
