@@ -119,6 +119,15 @@
 		// <![CDATA[
 			function update_image(newimage)
 			{
+				newimage = String(newimage || '');
+
+				// Allow only simple image file names to prevent scriptable/protocol/path payloads.
+				if (!/^[A-Za-z0-9._-]+$/.test(newimage) && newimage != 'no_image')
+				{
+					document.getElementById('image_upload_icon').src = "{ROOT_PATH}images/spacer.gif";
+					return;
+				}
+
 				if (newimage == 'no_image')
 				{
 					document.getElementById('image_upload_icon').src = "{ROOT_PATH}images/spacer.gif";
