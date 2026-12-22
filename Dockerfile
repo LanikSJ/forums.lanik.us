@@ -6,7 +6,7 @@ COPY composer.json ./
 RUN composer install --no-dev --ignore-platform-reqs --no-interaction --no-scripts
 
 # Stage 2: PHP-FPM Server
-FROM php:8.1-fpm-alpine
+FROM php:8.6-fpm-alpine
 
 # Install PHP extensions required by phpBB on Alpine
 RUN apk add --no-cache \
